@@ -1,0 +1,63 @@
+﻿{
+    "name": "God + Stealth (Offline)",
+    "description": "God mode and selective stealth for offline/single-player PAYDAY 2 (SuperBLT). Toggle both in Mod Keybinds.",
+    "author": "LOTTAWOTTA",
+    "contact": "GitHub: https://github.com/LOTTAWOTTA | mgh",
+    "version": "1.0.0",
+    "hooks": [
+        {
+            "hook_id": "lib/units/beings/player/playerdamage",
+            "script_path": "godmode.lua"
+        },
+        {
+            "hook_id": "lib/managers/group_ai_states/groupaistatebase",
+            "script_path": "stealth.lua"
+        },
+        {
+            "hook_id": "lib/units/enemies/cop/logics/coplogicidle",
+            "script_path": "stealth.lua"
+        },
+        {
+            "hook_id": "lib/units/enemies/cop/logics/coplogicarrest",
+            "script_path": "stealth.lua"
+        },
+        {
+            "hook_id": "lib/units/enemies/cop/logics/coplogictravel",
+            "script_path": "stealth.lua"
+        },
+        {
+            "hook_id": "lib/units/enemies/cop/logics/coplogicsniper",
+            "script_path": "stealth.lua"
+        },
+        {
+            "hook_id": "lib/units/weapons/sawweaponbase",
+            "script_path": "stealth.lua"
+        },
+        {
+            "hook_id": "lib/units/weapons/newraycastweaponbase",
+            "script_path": "stealth.lua"
+        }
+    ],
+    "keybinds": [
+        {
+            "keybind_id": "GodStealthOffline_toggle_god",
+            "name": "Toggle God Mode (ON/OFF)",
+            "description": "Toggles offline god mode on/off. Bind a key in Options > Mod Keybinds.",
+            "script_path": "toggle_godmode.lua",
+            "run_in_menu": true,
+            "run_in_game": true,
+            "show_in_menu": true,
+            "localized": false
+        },
+        {
+            "keybind_id": "GodStealthOffline_toggle_stealth",
+            "name": "Toggle Stealth (ON/OFF)",
+            "description": "Toggles offline stealth on/off. Bind a key in Options > Mod Keybinds.",
+            "script_path": "toggle_stealth.lua",
+            "run_in_menu": true,
+            "run_in_game": true,
+            "show_in_menu": true,
+            "localized": false
+        }
+    ]
+}
