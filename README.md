@@ -19,8 +19,7 @@ Both features are toggleable in-game via **Mod Keybinds**.
 
 | Mod Keybinds | In-game toggles |
 |---|---|
-| <img width="235" height="86" alt="{33D4C1C2-62BD-468D-B6DB-A631A0C7D976}" src="https://github.com/user-attachments/assets/beaa92bb-adcb-4bd2-a572-e7633e9fc8e0" />
-| <img width="492" height="85" alt="{F37122CC-B4D7-421F-9F2F-88A8EFE58D3E}" src="https://github.com/user-attachments/assets/f9e7a662-94f7-4c41-b4a0-f4d492fbadcf" />|
+| <img width="235" height="86" alt="Mod Keybinds" src="https://github.com/user-attachments/assets/beaa92bb-adcb-4bd2-a572-e7633e9fc8e0" /> | <img width="492" height="85" alt="In-game toggles" src="https://github.com/user-attachments/assets/f9e7a662-94f7-4c41-b4a0-f4d492fbadcf" /> |
 
 ---
 
