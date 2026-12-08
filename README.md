@@ -1,4 +1,5 @@
-<img width="1280" height="640" alt="PAYDAY 2 God Mode + Stealth Offline banner" src="assets/banner.png" />
+<img width="1280" height="640" alt="banner" src="https://github.com/user-attachments/assets/c8d40f5f-cc16-409b-8094-8990d64ee2b3" />
+
 
 # PAYDAY 2 - God Mode + Stealth (Offline, Steam)
 
